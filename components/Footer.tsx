@@ -121,6 +121,7 @@ export default function Footer() {
               { href: "/services",       label: "Services" },
               { href: "/domiciliary-care", label: "Domiciliary Care" },
               { href: "/counseling",     label: "Counseling" },
+              { href: "/books",          label: "Books" },
               { href: "/gallery",        label: "Gallery" },
               { href: "/careers",        label: "Careers" },
               { href: "/blog",           label: "News" },
