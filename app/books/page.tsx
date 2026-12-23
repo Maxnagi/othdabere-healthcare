@@ -87,6 +87,7 @@ const books: Book[] = [
     image: "/images/books/betrayal-of-trust.png",
     accent: "#14532D",
     accentSoft: "#FEF3C7",
+    amazonUrl: "https://share.google/GSyQJvFAEYRJ0GiVF",
   },
   {
     num: 4,
@@ -126,6 +127,7 @@ const books: Book[] = [
     image: "/images/books/before-you-say-i-do-again.png",
     accent: "#14532D",
     accentSoft: "#FEF9C3",
+    amazonUrl: "https://amzn.eu/d/07dQIO2p",
   },
 ]
 
